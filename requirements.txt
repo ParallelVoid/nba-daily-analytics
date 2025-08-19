@@ -1,0 +1,6 @@
+requests
+ipython
+pandas
+matplotlib
+numpy
+jupyterlab
